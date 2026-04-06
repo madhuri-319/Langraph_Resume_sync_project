@@ -1,0 +1,50 @@
+/* Sidebar Container */
+#sidebar-wrapper {
+  min-height: 100vh;
+  width: 280px;
+  background-color: #121921; /* The deep navy from your screenshot */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar Logo Area */
+.sidebar-heading {
+  padding: 2rem 1.5rem;
+}
+
+/* Sidebar Links Default State */
+.list-group-item {
+  border: none;
+  background-color: transparent;
+  color: #a0aec0; /* Subdued gray text */
+  padding: 0.8rem 1.2rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+/* Hover State - Subtle background */
+.list-group-item:hover {
+  background-color: #1a222c !important;
+  color: #ffffff !important;
+}
+
+/* Selected/Active State (The highlight in your screenshot) */
+.active-nav {
+  background-color: #252f3d !important; /* Slightly lighter navy/gray */
+  color: #ffffff !important;
+  border-radius: 12px; /* Rounded corners as seen in image */
+}
+
+/* Icon Spacing */
+.list-group-item i {
+  font-size: 1.2rem;
+  width: 25px;
+  margin-right: 15px;
+}
+
+/* Settings at the bottom */
+.mt-auto {
+  border-top: 1px solid #1e293b;
+}

@@ -1,0 +1,53 @@
+/* Sidebar Styles */
+#sidebar-wrapper {
+  min-height: 100vh;
+  width: 280px;
+  background-color: #121921; /* Dark Navy Sidebar */
+  display: flex;
+  flex-direction: column;
+}
+
+.active-nav {
+  background-color: #252f3d !important;
+  color: white !important;
+  border: none;
+}
+
+/* Card Backgrounds */
+.card-blue { background-color: #eef4ff; }
+.card-green { background-color: #e9f7ef; }
+.card-gray { background-color: #f8f9fa; }
+.card-yellow { background-color: #fff8ec; }
+
+/* Icon Box Styles */
+.icon-box {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.icon-blue { background-color: #d1e3ff; color: #3b82f6; }
+.icon-green { background-color: #d5f2e1; color: #22c55e; }
+
+/* Activity Feed */
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.stats-item { background-color: #f4f7fe; }
+.stats-icon {
+  width: 35px;
+  height: 35px;
+  background: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
